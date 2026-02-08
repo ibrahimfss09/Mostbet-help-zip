@@ -1,0 +1,13 @@
+{
+  "name": "mostbethelp-support-bot",
+  "version": "2.0.0",
+  "type": "module",
+  "dependencies": {
+    "telegraf": "^4.16.2",
+    "firebase-admin": "^11.11.0"
+  },
+  "scripts": {
+    "start": "node bot.js",
+    "dev": "node --watch bot.js"
+  }
+}
